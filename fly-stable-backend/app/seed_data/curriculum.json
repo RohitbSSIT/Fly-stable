@@ -1,0 +1,1084 @@
+{
+ "subjects": [
+  {
+   "id": "air-reg",
+   "name": "Air Regulations",
+   "description": "DGCA Air Regulations, Operational Procedures, Communications and Human Factors affecting aviation.",
+   "parts": [
+    {
+     "id": "ar-p1",
+     "title": "PART I: AIR REGULATIONS, OPERATIONAL PROCEDURES AND COMMUNICATIONS",
+     "chapters": [
+      {
+       "id": "ar-1",
+       "title": "Definitions And Abbreviations",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "1"
+      },
+      {
+       "id": "ar-2",
+       "title": "International Organisations and Conventions",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "2"
+      },
+      {
+       "id": "ar-3",
+       "title": "Aircraft Nationality and Registration Marks",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "3"
+      },
+      {
+       "id": "ar-4",
+       "title": "Rules of the Air",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "4"
+      },
+      {
+       "id": "ar-5",
+       "title": "Air Traffic Services",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "5"
+      },
+      {
+       "id": "ar-6",
+       "title": "Separation Methods and Minima",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "6"
+      },
+      {
+       "id": "ar-7",
+       "title": "Separation in the Vicinity of Aerodromes",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "7"
+      },
+      {
+       "id": "ar-8",
+       "title": "Procedures for Aerodrome Control Service",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "8"
+      },
+      {
+       "id": "ar-9",
+       "title": "Use of Air Traffic Services Surveillance System",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "9"
+      },
+      {
+       "id": "ar-10",
+       "title": "Aeronautical Information Services",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "10"
+      },
+      {
+       "id": "ar-11",
+       "title": "Search and Rescue",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "11"
+      },
+      {
+       "id": "ar-12",
+       "title": "Visual Aids for Navigation",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "12"
+      },
+      {
+       "id": "ar-13",
+       "title": "Procedures for Air Navigation Services Aircraft Operations",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "13"
+      },
+      {
+       "id": "ar-14",
+       "title": "National Law",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "14"
+      },
+      {
+       "id": "ar-15",
+       "title": "Personnel Licensing",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "15"
+      },
+      {
+       "id": "ar-16",
+       "title": "Airworthiness of Aircraft",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "16"
+      },
+      {
+       "id": "ar-17",
+       "title": "Operational Procedures",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "17"
+      },
+      {
+       "id": "ar-18",
+       "title": "Special Operational Procedures and Hazards (General Aspects)",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "18"
+      },
+      {
+       "id": "ar-19",
+       "title": "Communications",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "19"
+      },
+      {
+       "id": "ar-20",
+       "title": "Aircraft Accident and Incident",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "20"
+      },
+      {
+       "id": "ar-21",
+       "title": "Facilitation",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "21"
+      },
+      {
+       "id": "ar-22",
+       "title": "Security - Safeguarding International Civil Aviation against Acts of Unlawful Interference",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "22"
+      }
+     ]
+    },
+    {
+     "id": "ar-p2",
+     "title": "PART II: HUMAN FACTORS AFFECTING AVIATION",
+     "chapters": [
+      {
+       "id": "ar-23",
+       "title": "Human Performance and Limitations",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "23"
+      },
+      {
+       "id": "ar-24",
+       "title": "Crew Resource Management (CRM), Threat and Error Management (TEM) and Line-Oriented Flight Training (LOFT)",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "24"
+      },
+      {
+       "id": "ar-25",
+       "title": "Aviation Psychology and Human Factors",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "25"
+      },
+      {
+       "id": "ar-26",
+       "title": "Aviation Physiology and Human Factors",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "26"
+      },
+      {
+       "id": "ar-27",
+       "title": "Additional Practice Questions: Human Factors",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15,
+       "legacyId": "27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "met",
+   "name": "Aviation Meteorology",
+   "description": "Atmospheric science, weather patterns, METAR/TAF decoding and aviation weather hazards.",
+   "parts": [
+    {
+     "id": "met-p1",
+     "title": "Meteorology Foundations",
+     "chapters": [
+      {
+       "id": "met-1",
+       "title": "The Atmosphere & Pressure",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "met-2",
+       "title": "Temperature & Humidity",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "met-3",
+       "title": "Wind & Global Circulation",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "met-4",
+       "title": "Clouds, Precipitation & Fronts",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "met-5",
+       "title": "Thunderstorms & Icing Hazards",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "met-6",
+       "title": "METAR, TAF & Weather Reporting",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nav",
+   "name": "Air Navigation",
+   "description": "General navigation, aircraft instruments, radio navigation and sample papers from multiple providers.",
+   "subModules": [
+    {
+     "id": "nav-oxford",
+     "name": "Oxford",
+     "provider": "Oxford Aviation Academy",
+     "parts": [
+      {
+       "id": "nav-oxf-p1",
+       "title": "PART I: GENERAL NAVIGATION",
+       "chapters": [
+        {
+         "id": "nav-1",
+         "title": "The Solar System",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-2",
+         "title": "The Earth",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-3",
+         "title": "Projections",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-4",
+         "title": "Convergency",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-5",
+         "title": "Time",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-6",
+         "title": "Compass and Directions",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-7",
+         "title": "Distances on Earth Surface",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-8",
+         "title": "Magnetism and Compasses",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-9",
+         "title": "Dead Reckoning Navigation (DR)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-10",
+         "title": "Measurement of DR Elements Pressure",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-11",
+         "title": "Measurement / Determination of Temperature",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-12",
+         "title": "Measurement of Elements",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-13",
+         "title": "In-flight Navigation",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-14",
+         "title": "Mass and Balance - Aero Planes",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-15",
+         "title": "Performance",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-16",
+         "title": "Flight Planning and Monitoring - Aero Planes",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        }
+       ]
+      },
+      {
+       "id": "nav-oxf-p2",
+       "title": "PART II: AIRCRAFT INSTRUMENTS",
+       "chapters": [
+        {
+         "id": "nav-17",
+         "title": "Air Data Systems (Pressure Instruments)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-18",
+         "title": "Altimeter",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-19",
+         "title": "Air Speed Indicator (ASI)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-20",
+         "title": "Vertical Speed Indicator (VSI)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-21",
+         "title": "Gyroscope",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-22",
+         "title": "Inertial Navigation",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-23",
+         "title": "Altitude Alert Systems",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-24",
+         "title": "Power Plant and System Monitoring Instruments",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-25",
+         "title": "Basics of Electronic Displays",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        }
+       ]
+      },
+      {
+       "id": "nav-oxf-p3",
+       "title": "PART III: RADIO NAVIGATION",
+       "chapters": [
+        {
+         "id": "nav-26",
+         "title": "Basic Radio Theory",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-27",
+         "title": "ADF / NDB",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-28",
+         "title": "Track and Drift Questions",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-29",
+         "title": "Very High Frequency Omni Direction Radio Range (VOR)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-30",
+         "title": "VOR/RMI/ADF Related Questions",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-31",
+         "title": "Holding, Radial Intercept, Bearing to Plot",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-32",
+         "title": "ILS (Instrument Landing System)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-33",
+         "title": "Radar",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-34",
+         "title": "Global Navigation Satellite Systems (GNSS)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-35",
+         "title": "Summary of Navigation Aids and Instruments",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        }
+       ]
+      },
+      {
+       "id": "nav-oxf-p4",
+       "title": "PART IV: SAMPLE PAPERS",
+       "chapters": [
+        {
+         "id": "nav-36",
+         "title": "Sample Paper 1",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-37",
+         "title": "Sample Paper 2",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-38",
+         "title": "Sample Paper 3",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-39",
+         "title": "Sample Paper 4",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-40",
+         "title": "Sample Paper 5",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-41",
+         "title": "Sample Paper 6",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-42",
+         "title": "Sample Paper 7",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "nav-43",
+         "title": "Sample Paper 8",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nav-rk-bali",
+     "name": "R.K Bali",
+     "provider": "R.K Bali",
+     "parts": [
+      {
+       "id": "nav-rkb-p1",
+       "title": "PART I: GENERAL NAVIGATION",
+       "chapters": [
+        {
+         "id": "rk-nav-1",
+         "title": "The Solar System",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-2",
+         "title": "The Earth",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-3",
+         "title": "Projections",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-4",
+         "title": "Convergency",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-5",
+         "title": "Time",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-6",
+         "title": "Compass and Directions",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-7",
+         "title": "Distances on Earth Surface",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-8",
+         "title": "Magnetism and Compasses",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-9",
+         "title": "Dead Reckoning Navigation (DR)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-10",
+         "title": "Measurement of DR Elements Pressure",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-11",
+         "title": "Measurement/ Determination of Temperature",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-12",
+         "title": "Measurement of Elements",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-13",
+         "title": "In-flight Navigation",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-14",
+         "title": "Mass and Balance Aero Planes",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-15",
+         "title": "Performance",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-16",
+         "title": "Flight Planning and Monitoring - Aero Planes",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        }
+       ]
+      },
+      {
+       "id": "nav-rkb-p2",
+       "title": "PART II: AIRCRAFT INSTRUMENTS",
+       "chapters": [
+        {
+         "id": "rk-nav-17",
+         "title": "Air Data Systems (Pressure Instruments)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-18",
+         "title": "Altimeter",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-19",
+         "title": "Air Speed Indicator (ASI)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-20",
+         "title": "Vertical Speed Indicator (VSI)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-21",
+         "title": "Gyroscope",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-22",
+         "title": "Inertial Navigation",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-23",
+         "title": "Altitude Alert Systems",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-24",
+         "title": "Power Plant and System Monitoring Instruments",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-25",
+         "title": "Basics of Electronic Displays",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        }
+       ]
+      },
+      {
+       "id": "nav-rkb-p3",
+       "title": "PART III: RADIO NAVIGATION",
+       "chapters": [
+        {
+         "id": "rk-nav-26",
+         "title": "Basic Radio Theory",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-27",
+         "title": "ADF/NDB",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-28",
+         "title": "Track and Drift Questions",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-29",
+         "title": "Very High Frequency Omni Direction Radio Range (VOR)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-30",
+         "title": "VOR/RMI/ADF Related Questions",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-31",
+         "title": "Holding, Radial Intercept, Bearing to Plot",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-32",
+         "title": "ILS (Instrument Landing System)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-33",
+         "title": "Radar",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-34",
+         "title": "Global Navigation Satellite Systems (GNSS)",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-35",
+         "title": "Summary of Navigation Aids and Instruments",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        }
+       ]
+      },
+      {
+       "id": "nav-rkb-p4",
+       "title": "PART IV: SAMPLE PAPERS",
+       "chapters": [
+        {
+         "id": "rk-nav-36",
+         "title": "Sample Paper 1",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-37",
+         "title": "Sample Paper 2",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-38",
+         "title": "Sample Paper 3",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-39",
+         "title": "Sample Paper 4",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-40",
+         "title": "Sample Paper 5",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-41",
+         "title": "Sample Paper 6",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-42",
+         "title": "Sample Paper 7",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        },
+        {
+         "id": "rk-nav-43",
+         "title": "Sample Paper 8",
+         "completed": false,
+         "locked": false,
+         "durationMinutes": 15
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nav-dgca",
+     "name": "DGCA Past Papers",
+     "provider": "DGCA India",
+     "parts": [
+      {
+       "id": "nav-dgca-p1",
+       "title": "DGCA Navigation Past Papers",
+       "chapters": [
+        {
+         "id": "nav-dgca-1",
+         "title": "Past Paper Set 1",
+         "completed": false,
+         "locked": true,
+         "durationMinutes": 15
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-gen",
+   "name": "Technical General",
+   "description": "Airframe construction, piston & turbine engines, hydraulics, electrical and environmental systems.",
+   "parts": [
+    {
+     "id": "tg-p1",
+     "title": "Technical Basics",
+     "chapters": [
+      {
+       "id": "tg-1",
+       "title": "Airframe & Structural Integrity",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "tg-2",
+       "title": "Piston Engine Fundamentals",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "tg-3",
+       "title": "Gas Turbine & Jet Propulsion",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "tg-4",
+       "title": "Hydraulics & Flight Controls",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "tg-5",
+       "title": "Aviation Electrical Systems",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "tg-6",
+       "title": "Environmental & Oxygen Systems",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rt",
+   "name": "Radio Telephony",
+   "description": "Radio principles, aviation phraseology, standard procedures and emergency communication protocols.",
+   "parts": [
+    {
+     "id": "rt-p1",
+     "title": "Telephony Foundations",
+     "chapters": [
+      {
+       "id": "rt-1",
+       "title": "Principles of Radio",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "rt-2",
+       "title": "Aviation Procedures",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "rt-3",
+       "title": "Radiotelephony Techniques",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      },
+      {
+       "id": "rt-4",
+       "title": "Emergency Procedures",
+       "completed": false,
+       "locked": false,
+       "durationMinutes": 15
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "contents": {
+  "ar-2": "\n# INTERNATIONAL ORGANISATIONS AND CONVENTIONS\n\n## PARIS CONVENTION, 1919\n\n• The first major international agreement on civil aviation was the **Convention Relating to the Regulation of Aerial Navigation**.\n• It was signed on **13 October 1919** at the Paris Peace Conference, under the League of Nations.\n• The Paris Convention set early technical standards for international civil aviation.\n• It also created the **International Commission on Air Navigation (ICAN)** – often seen as the predecessor of ICAO.\n• This convention was later replaced by the **Chicago Convention** (signed on 7 December 1944).\n\n## CHICAGO CONVENTION, 1944\n\n• Signed on **7 December 1944**, the Chicago Convention contains **96 articles**.\n• **India has ratified** this convention.\n• Below are some key articles concerning **Air Navigation**:\n\n### Article 1 – Sovereignty\nEvery State has complete and exclusive sovereignty over the airspace above its territory.\n\n### Article 2 – Territory\nFor this Convention, a State’s territory includes its land areas and the territorial waters next to them.\n\n### Article 3 – Civil and State Aircraft\n(a) This Convention applies only to civil aircraft, not to state aircraft.\n(b) Aircraft used for military, customs, or police services are considered state aircraft.\n(c) A state aircraft of one contracting State may not fly over or land in another State’s territory without special permission, and must follow the terms of that permission.\n(d) When making rules for their state aircraft, contracting States must pay due regard to the safety of civil aircraft navigation.\n\n### Article 4 – Misuse of Civil Aviation\nEvery contracting State agrees not to use civil aviation for any purpose that goes against the aims of this Convention.\n\n---\n\n## FLIGHT OVER TERRITORY OF CONTRACTING STATES\n\n### Article 5 – Right of Non-Scheduled Flight\nWhile scheduled flights are restricted, aircraft on non-scheduled flights have the right to:\n• Fly over another State’s territory,\n• Make stops for non-traffic purposes (First and Second Freedom rights).\nHowever, the State being overflown can require such aircraft to land, follow set routes, or obtain special permission.\n\n### Article 6 – Scheduled Air Services\nNo scheduled international air service may operate over or into a contracting State without that State’s special permission or authorisation, and only according to the terms given.\n\n### Article 7 – Cabotage\nEach contracting State may refuse permission to other States’ aircraft to pick up passengers, mail, or cargo within its territory for payment, if both the pickup and destination are inside that same State.\nEach State also agrees:\n• Not to make any arrangement that grants such a right exclusively to another State or its airline,\n• Not to seek such an exclusive privilege from any other State.\n\n### Article 8 – Pilotless Aircraft\nNo pilotless aircraft may fly over a contracting State without special permission and in compliance with that permission.\nEach State must ensure that pilotless flights in areas open to civil aircraft are controlled to avoid danger to civil aircraft.\n\n### Article 9 – Prohibited Areas\nEach contracting State may, for military necessity or public safety, uniformly restrict or prohibit aircraft of other States from flying over certain parts of its territory.\n\n### Article 10 – Landing at Customs Airport\nA State may require that any landing or departure from its territory take place only at a designated customs airport.\n\n### Article 11 – Applicability of Air Regulations\nThe air laws and regulations of a contracting State apply equally to aircraft of all contracting States, without discrimination.\n\n### Article 12 – Rules of the Air\nEach contracting State agrees to ensure that every aircraft flying over its territory or carrying its nationality mark complies with the rules of flight. Over the high seas, the rules in force are those set by ICAO.\n\n### Article 13 – Entry and Clearance Regulations\nA State’s laws regarding entry, clearance, immigration, passports, customs, and quarantine must be obeyed by passengers, crew, and cargo upon entry, departure, or while within that State’s territory.\n\n### Article 14 – Prevention of Spread of Disease\nEach contracting State agrees to take effective measures to prevent the spread of communicable diseases through air navigation.\n\n### Article 15 – Airport and Similar Charges\nAny charges imposed by a contracting State for the use of airports and air navigation facilities must be non-discriminatory. No fees may be charged solely for the right of transit over, entry into, or exit from its territory.\n\n### Article 16 – Search of Aircraft\nAuthorised authorities of each contracting State have the right to search aircraft of other contracting States upon landing or departure, without causing unreasonable delay.\n\n---\n\n## NATIONALITY OF AIRCRAFT\n\n### Article 17 – Nationality of Aircraft\nAircraft have the nationality of the State in which they are registered.\n\n### Article 18 – Dual Registration\nAn aircraft cannot be validly registered in more than one State, but its registration may be changed from one State to another.\n\n### Article 19 – National Laws Governing Registration\nThe registration or transfer of registration of aircraft in any contracting State must follow its own laws and regulations.\n\n### Article 20 – Display of Marks\nEvery aircraft engaged in international air navigation must display its appropriate nationality and registration marks.\n\n### Article 21 – Report of Registrations\nEach contracting State agrees to provide, on demand, information about the registration and ownership of any aircraft registered in that State.\n\n---\n\n## INTERNATIONAL CIVIL AVIATION ORGANIZATION (ICAO)\n\n• Established by the **Chicago Convention (1944)**, ICAO officially came into existence on **4 April 1947**.\n• **Headquarters:** Montreal, Canada.\n• **Status:** A specialised agency of the United Nations (UN).\n\n### Objectives of ICAO:\n1. Ensure the safe and orderly growth of international civil aviation throughout the world.\n2. Encourage the arts of aircraft design and operation for peaceful purposes.\n3. Encourage the development of airways, airports, and air navigation facilities.\n4. Meet the needs of the peoples of the world for safe, regular, efficient, and economical air transport.\n5. Prevent economic waste caused by unreasonable competition.\n6. Ensure that the rights of contracting States are fully respected and that every contracting State has a fair opportunity to operate international airlines.\n7. Avoid discrimination between contracting States.\n8. Promote safety of flight in international air navigation.\n9. Promote generally the development of all aspects of international civil aeronautics.\n\n### Structure of ICAO:\n1. **The Assembly:**\n   - Composed of representatives from all contracting States.\n   - Meets at least once every three years.\n   - Determines policy, reviews the budget, and elects the Council.\n\n2. **The Council:**\n   - The permanent governing body responsible to the Assembly.\n   - Composed of **36 contracting States** elected by the Assembly for a 3-year term.\n   - Adopts International Standards and Recommended Practices (SARPs) and incorporates them as Annexes to the Convention.\n\n3. **The Secretariat:**\n   - Headed by the Secretary General.\n   - Divided into five main bureaus: Air Navigation, Air Transport, Technical Co-operation, Legal, and Administration & Services.\n\n---\n\n## ICAO ANNEXES (1 TO 19)\n\nICAO adopts standards and recommended practices grouped into 19 Annexes:\n- **Annex 1:** Personnel Licensing\n- **Annex 2:** Rules of the Air\n- **Annex 3:** Meteorological Service for International Air Navigation\n- **Annex 4:** Aeronautical Charts\n- **Annex 5:** Units of Measurement to be used in Air and Ground Operations\n- **Annex 6:** Operation of Aircraft (Part I, II, III)\n- **Annex 7:** Aircraft Nationality and Registration Marks\n- **Annex 8:** Airworthiness of Aircraft\n- **Annex 9:** Facilitation\n- **Annex 10:** Aeronautical Telecommunications (Vols I–V)\n- **Annex 11:** Air Traffic Services\n- **Annex 12:** Search and Rescue\n- **Annex 13:** Aircraft Accident and Incident Investigation\n- **Annex 14:** Aerodromes (Vols I & II)\n- **Annex 15:** Aeronautical Information Services\n- **Annex 16:** Environmental Protection (Vols I–IV)\n- **Annex 17:** Security – Safeguarding International Civil Aviation Against Acts of Unlawful Interference\n- **Annex 18:** The Safe Transport of Dangerous Goods by Air\n- **Annex 19:** Safety Management\n\n---\n\n## OTHER KEY CONVENTIONS\n\n### 1. Rome Convention (1952 / 1978)\nDeals with damage caused by foreign aircraft to third parties on the surface.\n\n### 2. Tokyo Convention (1963)\nDeals with offences and certain other acts committed on board aircraft. Grants special powers to aircraft commanders to maintain order and discipline.\n\n### 3. Hague Convention (1970)\nDeals with the suppression of unlawful seizure of aircraft (Anti-Hijacking).\n\n### 4. Montreal Convention (1971)\nDeals with the suppression of unlawful acts against the safety of civil aviation (Sabotage).\n\n### 5. Montreal Convention (1999)\nModernised airline passenger and cargo liability rules (superseding Warsaw Convention 1929 limits).\n"
+ }
+}

@@ -1,0 +1,407 @@
+/* Portal stylesheet (student + admin). Fonts are imported by the portal layout (@fontsource-variable).
+   Only the portal's own files are scanned, so its utilities never reach the public site's CSS. */
+@import "tailwindcss" source(none);
+@source "../portal";
+
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Space Grotesk", sans-serif;
+  --font-cx3: "Oswald Variable", "Oswald", sans-serif;
+
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.025em;
+
+  --color-fly-gold: #F59E0B;
+  --color-fly-bronze: #D97706;
+  --color-fly-blue: #0284C7;
+  --color-fly-steel: #F1F5F9;
+  --color-fly-error: #EF4444;
+  --color-fly-success: #10B981;
+
+  --color-aero-deep: #FDFCFB;
+  --color-aero-panel: #FFFFFF;
+  --color-aero-border: rgba(245, 158, 11, 0.2);
+
+  /* Shared premium easing used by the glass system. */
+  --ease-glide: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Generates the animate-shake utility natively. */
+  --animate-shake: shake 0.5s cubic-bezier(.36, .07, .19, .97) both;
+}
+
+/* --------------------------------------------------------------------------
+   BASE
+   -------------------------------------------------------------------------- */
+@layer base {
+  :root {
+    --sat: env(safe-area-inset-top);
+    --sar: env(safe-area-inset-right);
+    --sab: env(safe-area-inset-bottom);
+    --sal: env(safe-area-inset-left);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  /* Prevent rubber-banding under sticky headers. */
+    overscroll-behavior-y: none;
+  }
+
+  body {
+    @apply bg-aero-deep text-slate-900 font-sans selection:bg-fly-gold/20 tracking-tight;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv05", "cv08", "cv11", "ss01", "tnum";
+
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+    width: 100%;
+    overflow-x: hidden;
+
+  /* Remove default gray tap highlights on mobile. */
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Prevent iOS focus-zoom. Scoped to touch devices so the desktop type
+     scale stays intact (no more global !important override). */
+  @media (pointer: coarse) {
+    input,
+    select,
+    textarea {
+      font-size: max(16px, 1rem);
+    }
+  }
+
+  a,
+  button {
+    touch-action: manipulation;
+  }
+
+  /* Global keyboard focus indicator (was previously missing). */
+  :focus-visible {
+    outline: 2px solid var(--color-fly-blue);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* Global scrollbar — cross-engine. */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-slate-200) transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-200 border-2 border-transparent bg-clip-content rounded-full hover:bg-slate-300 transition-colors;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   UTILITIES
+   -------------------------------------------------------------------------- */
+@layer utilities {
+  /* NOTE: the old hand-written .text-[10px] etc. rules were invalid CSS
+     (unescaped brackets) and unnecessary — Tailwind generates arbitrary
+     text sizes on demand. .text-xs is provided by Tailwind itself. */
+
+  /* Knife-sharp rendering, scoped with :where() so it never wins the
+     cascade against real utilities. */
+  :where(.font-display),
+  :where(.font-black) {
+    text-rendering: geometricPrecision;
+  }
+
+  .cursor-pointer {
+    cursor: pointer;
+    user-select: none;
+  }
+
+  /* Touch-friendly hit-area helper. */
+  .touch-target {
+    @apply min-h-[44px] min-w-[44px] flex items-center justify-center;
+  }
+
+  /* Slim scrollbar for internal scroll panes. */
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-slate-200) transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-slate-200 rounded-full hover:bg-slate-300 transition-colors;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   KEYFRAMES
+   -------------------------------------------------------------------------- */
+@keyframes shake {
+  10%, 90% { transform: translate3d(-1px, 0, 0); }
+  20%, 80% { transform: translate3d(2px, 0, 0); }
+  30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+  40%, 60% { transform: translate3d(4px, 0, 0); }
+}
+
+/* Premium Glass Card Sparkle Flare (Avionic Glint) */
+@keyframes sparkleGlintPulse {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(0.85) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15) rotate(4deg);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   GLASS SYSTEM — Avionic Glass Console
+   Hover effects are gated behind (hover: hover) so touch devices never get
+   sticky hover states, and the sheen animates transform only.
+   -------------------------------------------------------------------------- */
+
+.glass-flare {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 30;
+  mix-blend-mode: screen;
+  animation: sparkleGlintPulse 3s ease-in-out infinite;
+}
+
+.glass-flare::before,
+.glass-flare::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.8) 15%, rgba(255, 255, 255, 0) 70%);
+  transform: translate(-50%, -50%);
+}
+
+/* Horizontal sparkle line */
+.glass-flare::before {
+  width: 32px;
+  height: 2px;
+}
+
+/* Vertical sparkle line */
+.glass-flare::after {
+  width: 2px;
+  height: 32px;
+}
+
+/* Center core glow */
+.glass-flare-core {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 0 10px 4px rgba(255, 255, 255, 1);
+}
+
+/* Hyper-realistic 100% transparent beveled glass sheet. */
+.glass-card-premium {
+  position: relative;
+  overflow: hidden;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  box-shadow:
+    inset 0 1.5px 4px rgba(255, 255, 255, 0.45),
+    inset 0 -1px 3px rgba(255, 255, 255, 0.15),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 12px 32px rgba(0, 0, 0, 0.06) !important;
+  transition: border-color 0.5s var(--ease-glide), box-shadow 0.5s var(--ease-glide);
+}
+
+/* Sweeping glossy sheen — transform-only animation (GPU-composited). */
+.glass-card-premium::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.18) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: translateX(-150%) skewX(-20deg);
+  transition: transform 0.8s var(--ease-glide);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.glass-card-reflection {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.08) 45%, rgba(255, 255, 255, 0) 45.1%);
+  pointer-events: none;
+  z-index: 1;
+  transition: background 0.5s var(--ease-glide);
+}
+
+/* Molded 3D crystalline translucent SVG icon. */
+.crystal-icon-glass {
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.8)) drop-shadow(0 0 12px rgba(255, 255, 255, 0.3)) !important;
+  stroke-width: 1.25 !important;
+  stroke: #ffffff !important;
+  fill: rgba(255, 255, 255, 0.04) !important;
+  transition: filter 0.5s var(--ease-glide), fill 0.5s var(--ease-glide), transform 0.5s var(--ease-glide) !important;
+}
+
+/* Hover states — pointer devices only. */
+@media (hover: hover) {
+  .glass-card-premium:hover {
+    border: 1px solid rgba(255, 255, 255, 0.6) !important;
+    box-shadow:
+      inset 0 2px 6px rgba(255, 255, 255, 0.65),
+      inset 0 -1.5px 4px rgba(255, 255, 255, 0.22),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.15),
+      0 20px 40px rgba(0, 0, 0, 0.1) !important;
+  }
+
+  .glass-card-premium:hover::before {
+    transform: translateX(150%) skewX(-20deg);
+  }
+
+  .glass-card-premium:hover .glass-card-reflection {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.32) 0%, rgba(255, 255, 255, 0.12) 48%, rgba(255, 255, 255, 0) 48.1%);
+  }
+
+  .glass-card-premium:hover .crystal-icon-glass {
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.95)) drop-shadow(0 0 16px rgba(0, 243, 255, 0.6)) !important;
+    fill: rgba(255, 255, 255, 0.08) !important;
+    transform: scale(1.04) !important;
+  }
+}
+
+/* Specular typography for glassmorphic elements. */
+.glass-card-premium h1,
+.glass-card-premium h2,
+.glass-card-premium h3,
+.glass-card-premium h4,
+.glass-card-premium p,
+.glass-card-premium span,
+.glass-card-premium button,
+.glass-card-premium div:not(.glass-card-reflection):not(.glass-flare) {
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.4),
+    0 0 1px rgba(0, 0, 0, 0.4) !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Maximized white brightness for labels inside transparent glass cards. */
+.glass-card-premium .text-white,
+.glass-card-premium h1,
+.glass-card-premium h2,
+.glass-card-premium h3,
+.glass-card-premium h4 {
+  color: #FFFFFF !important;
+  opacity: 1 !important;
+}
+
+.glass-card-premium .text-blue-100 {
+  color: #FFFFFF !important;
+  opacity: 1 !important;
+}
+
+.glass-card-premium .text-white\/40,
+.glass-card-premium .text-white\/50,
+.glass-card-premium .text-white\/60,
+.glass-card-premium .text-white\/70 {
+  color: #FFFFFF !important;
+  opacity: 0.95 !important;
+}
+
+/* --------------------------------------------------------------------------
+   TTS SEGMENT HIGHLIGHT
+   -------------------------------------------------------------------------- */
+.tts-active-highlight {
+  background: linear-gradient(90deg, rgba(2, 132, 199, 0.05) 0%, rgba(2, 132, 199, 0.01) 100%) !important;
+  border-left: 4px solid var(--color-fly-blue) !important;
+  padding-left: 12px !important;
+  border-radius: 0 8px 8px 0 !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  box-shadow: inset 2px 0 8px rgba(2, 132, 199, 0.03) !important;
+}
+
+/* No visual highlight when the user disables tracker preference. */
+.tts-no-highlight .tts-active-highlight {
+  background: transparent !important;
+  border-left: 4px solid transparent !important;
+  padding-left: 0px !important;
+  box-shadow: none !important;
+}
+
+/* ==========================================================================
+   ACCESSIBILITY MEDIA GATES
+   ========================================================================== */
+
+/* 1. Vestibular override — motion-sensitive users. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 2. Transparency-sensitive users — replace glass with a solid panel. */
+@media (prefers-reduced-transparency: reduce) {
+  .glass-card-premium {
+    background: rgba(15, 23, 42, 0.92) !important;
+    border-color: rgba(255, 255, 255, 0.25) !important;
+  }
+  .glass-card-reflection,
+  .glass-flare,
+  .glass-flare-core {
+    display: none !important;
+  }
+}
+
+/* 3. Windows High Contrast / forced colors. */
+@media (forced-colors: active) {
+  .glass-card-premium {
+    border: 1px solid CanvasText !important;
+    box-shadow: none !important;
+    background: Canvas !important;
+  }
+  .glass-card-premium::before,
+  .glass-card-reflection,
+  .glass-flare,
+  .glass-flare-core {
+    display: none !important;
+  }
+  .crystal-icon-glass {
+    filter: none !important;
+    stroke: currentColor !important;
+    fill: none !important;
+  }
+}

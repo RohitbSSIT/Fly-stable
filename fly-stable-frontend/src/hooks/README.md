@@ -1,0 +1,1 @@
+Place shared client hooks here when the original page's bundled interactions are migrated. The original landing page runtime is intentionally preserved in public/legacy to avoid changing the approved output.

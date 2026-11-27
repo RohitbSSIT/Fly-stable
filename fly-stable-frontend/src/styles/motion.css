@@ -1,0 +1,122 @@
+/* Fly Stable — motion polish.
+   Loaded after the design stylesheets. Only adjusts timing, easing and hover/transition
+   behaviour; layout and content are untouched. Class names like .sff0d3ab come from
+   design-states.css (generated from the design's hover/active/focus attributes). */
+
+:root {
+  --fs-ease-out: cubic-bezier(.16, 1, .3, 1); /* the design's signature ease */
+  --fs-ease-soft: cubic-bezier(.22, .8, .3, 1);
+  --fs-dur-fast: .25s;
+  --fs-dur: .45s;
+  --fs-dur-slow: .7s;
+}
+
+/* ---------------------------------------------------------------------------
+   1. Hover states that changed a property without transitioning it (they snapped).
+   ------------------------------------------------------------------------ */
+.s0e31253, /* footer "Copy" email button */
+.s8cae696, /* Features preview "Close" */
+.se0671cf  /* hero "Skip intro" pill */ {
+  transition: border-color var(--fs-dur-fast) var(--fs-ease-soft), color var(--fs-dur-fast) var(--fs-ease-soft);
+}
+.s7eb0571 /* Features preview action button */ {
+  transition: box-shadow var(--fs-dur) var(--fs-ease-out);
+}
+.sa8eed21 /* "Book a mentor session" / header Sign up */ {
+  transition: background-color .3s var(--fs-ease-soft), color .3s var(--fs-ease-soft) !important;
+}
+.s9f6fa3a /* login screen mobile menu links */ {
+  transition: background-color var(--fs-dur-fast) ease;
+}
+.se564890 /* News lead card: border joins the existing lift + shadow */ {
+  transition: opacity .8s, transform .9s cubic-bezier(.2, .9, .25, 1.05), box-shadow .45s var(--fs-ease-out), border-color .45s var(--fs-ease-out) !important;
+}
+
+/* Touch screens: no sticky "hover" lift after a tap on large cards. */
+@media (hover: none) {
+  .sff0d3ab:hover, .s8372e88:hover, /* subject cards */
+  .sbf30ad5:hover,                  /* news cards */
+  .sd03596e:hover,                  /* FAQ items */
+  .sa7abb34:hover                   /* tutor list rows */ {
+    transform: none !important;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   2. Mentors — clearer, smoother hover on the glass cards.
+   ------------------------------------------------------------------------ */
+#mentors .fs-mc-in {
+  transition: transform .65s var(--fs-ease-out), box-shadow .65s var(--fs-ease-out), border-color .4s ease, background .6s ease;
+}
+#mentors .fs-mc [data-crew-ph] {
+  transition: height .8s var(--fs-ease-out), border-radius .6s ease, filter .5s ease;
+}
+#mentors .fs-mc-no {
+  transition: border-color .4s ease, box-shadow .4s ease;
+}
+@media (hover: hover) {
+  #mentors .fs-mc:hover .fs-mc-in,
+  #mentors .fs-mc:focus-visible .fs-mc-in {
+    transform: translateY(-8px);
+    border-color: rgba(245, 158, 11, .6) !important;
+    box-shadow: inset 0 1px 0 #fff, 0 0 0 1px rgba(245, 158, 11, .16), 0 2px 6px rgba(20, 43, 59, .06), 0 52px 84px -42px rgba(20, 43, 59, .55) !important;
+  }
+  #mentors .fs-mc:hover [data-crew-ph] {
+    filter: saturate(1.08) brightness(1.03);
+  }
+  #mentors .fs-mc:hover .fs-mc-no {
+    border-color: rgba(245, 158, 11, .55) !important;
+    box-shadow: 0 6px 14px -8px rgba(245, 158, 11, .55);
+  }
+  #mentors .fs-mc:hover .fs-mc-chip {
+    transform: translateY(-1px);
+  }
+}
+#mentors .fs-mc:focus-visible .fs-mc-in {
+  box-shadow: inset 0 1px 0 #fff, inset 0 0 0 2px #F59E0B, 0 52px 84px -42px rgba(20, 43, 59, .55) !important;
+}
+
+/* ---------------------------------------------------------------------------
+   3. Tutors — featured card swap and the subject list "pop-out".
+   ------------------------------------------------------------------------ */
+/* While swapping tutors the card fades out quickly as a whole; the staggered
+   per-line transitions then play on the way back in. */
+#tutors article[data-swap="true"] * {
+  transition-duration: .18s !important;
+  transition-delay: 0s !important;
+}
+/* Subject rows: a stable, slightly larger hit area so the lifted row never slides out
+   from under the pointer (that caused hover flicker), and a softer, shorter lift. */
+#tutors .sa7abb34::after {
+  content: "";
+  position: absolute;
+  inset: -6px -14px -6px -4px;
+  border-radius: inherit;
+}
+@media (hover: hover) {
+  #tutors .sa7abb34:hover {
+    transform: perspective(900px) translate3d(-5px, -3px, 0) rotateY(-1.8deg) !important;
+  }
+}
+#tutors .sa7abb34 {
+  transition: opacity 1.1s var(--fs-ease-out), border-color .35s ease, transform .55s var(--fs-ease-out), box-shadow .55s var(--fs-ease-out), background .35s ease !important;
+}
+
+/* ---------------------------------------------------------------------------
+   4. Reduced motion — one global safety net on top of the per-section rules.
+   ------------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+  #mentors .fs-mc:hover .fs-mc-in,
+  #tutors .sa7abb34:hover {
+    transform: none !important;
+  }
+}
